@@ -1,36 +1,31 @@
-👋 Olá! Meu nome é **Henrique Portelinha**, um estudante e aspirante a desenvolvedor **Full Stack**, apaixonado por tecnologia, código e a constante evolução do mundo digital. Estou focado em construir minha carreira como desenvolvedor Full Stack utilizando tecnologias modernas para criar soluções eficientes e elegantes.
+# Henrique Portelinha
 
-## 🚀 Sobre mim
-- 🎓 Atualmente no **1º ano do ensino médio**, mas já dedicado a aprender desenvolvimento de software.
-- 💻 Estudando **HTML**, **CSS**, **JavaScript** e **PHP** para o Front-end e Back-end.
-- 🌐 Focado em me especializar em **Django** e **Laravel** como frameworks principais.
-- 🛠️ Trabalhando em projetos práticos e reais para reforçar meu aprendizado.
-- 🌟 Objetivo: Tornar-me um **desenvolvedor Full Stack profissional** e construir uma carreira sólida na área.
+Guaramirim, Santa Catarina, Brasil.
 
-## 🧑‍💻 O que estou aprendendo
-- **Front-end:** 
-  - HTML5, CSS3, JavaScript (ES6+).
-  - Frameworks: Bootstrap e (futuramente) React.js.
-- **Back-end:**
-  - PHP (com Laravel).
-  - Python (com Django).
-- **Outras tecnologias:**
-  - Banco de Dados: MySQL e PostgreSQL.
-  - Controle de versão com Git e GitHub.
-  - Práticas de segurança e performance em aplicações web.
+Estudante de Direito a partir de fevereiro de 2027, na UNIASSELVI Guaramirim, no período da noite e de forma presencial. Também construo sites e projetos digitais para a minha comunidade e para pequenos negócios da região.
 
-## 🛠️ Meus projetos
-Aqui estão alguns dos projetos que estou desenvolvendo para praticar minhas habilidades:
-- [Gerenciador de Tarefas](https://github.com/HenriquePortelinha/gerenciador-de-tarefas): Um sistema simples para gerenciar tarefas, feito em Django.
-- [API de Animes](https://github.com/HenriquePortelinha/api-de-animes): API para listar e gerenciar animes sem Front-end.
-- [Automação de E-mails](https://github.com/HenriquePortelinha/automacao-email-senha): Script de automação para envio de e-mails.
+## Projetos atuais
 
-## 🌱 Próximos passos
-- Aprender React.js e Vue.js para criar interfaces mais dinâmicas.
-- Aprofundar conhecimentos em Docker e DevOps para deploy de aplicações.
-- Criar um portfólio pessoal para divulgar meus projetos.
+- **all right**: plataforma de notícias e estudos de Direito, em linguagem simples. https://all-right.web.app
+- **Alright Juris**: jogo de Direito em pixel art para o navegador do celular, com casos de Penal, Civil e Tributário. https://allright-juris.web.app
+- **Farol Comunidade Cristã Guaramirim**: site da igreja, com agenda, ministérios e Bíblia no próprio site. https://farol-guaramirim.web.app
+- **Paula Portelinha**: site da terapeuta integrativa e mestre reikiana Paula Portelinha. https://paulaportelinhaterapeuta.com.br
+- **MM CentralTec**: amostra de site de loja de assistência técnica e produtos, em Jaraguá do Sul e Guaramirim.
+- **Portfólio**: apresentação dos sites e projetos que já fiz.
 
-## 📫 Entre em contato comigo
-- **GitHub:** [HenriquePortelinha](https://github.com/HenriquePortelinha)
-- **E-mail:** henriquesportelinha@gmail.com
-- **LinkedIn:** 
+## Estudos de programação
+
+Em 2024 eu estudava programação de forma autodidata. Os repositórios dessa época continuam aqui, organizados por tema:
+
+- Python e Django: [gerenciador de tarefas](https://github.com/HenriquePortelinha/projeto-gerenciador-tasks), [CRUD Django](https://github.com/HenriquePortelinha/CRUD-pythob-django-solo), [blog Django](https://github.com/HenriquePortelinha/projeto-python-django-blog), [biblioteca de usuários e livros](https://github.com/HenriquePortelinha/biblioteca-usuarios-livros)
+- APIs e automação: [API de cadastro de livros](https://github.com/HenriquePortelinha/api-cadastro-livros), [anime_api](https://github.com/HenriquePortelinha/anime_api), [pokemon-api](https://github.com/HenriquePortelinha/pokemon-api), [api-spotify](https://github.com/HenriquePortelinha/api-spotify), [automação de e-mail](https://github.com/HenriquePortelinha/automacao-email-senha)
+- Front-end: [CSS3 intermediário e avançado](https://github.com/HenriquePortelinha/CSS3-intermediario-e-avan-ado), [chalé hotel](https://github.com/HenriquePortelinha/chale-hotel), [portfólio pessoal antigo](https://github.com/HenriquePortelinha/portfolio-pessoal)
+
+## Tecnologias que uso
+
+HTML, CSS, JavaScript, Python, Django, Git e GitHub, Firebase Hosting.
+
+## Contato
+
+- GitHub: [HenriquePortelinha](https://github.com/HenriquePortelinha)
+- E-mail: henriquesportelinha@gmail.com
